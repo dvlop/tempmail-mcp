@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "MCP server for disposable email: create an inbox, wait for the message, get the confirmation code",
   "license": "MIT",
-  "author": "dvlop",
+  "author": "Temp Mail Generator (https://tempmailgenerator.net)",
   "type": "module",
   "bin": {
     "tempmail-mcp": "dist/index.js"
