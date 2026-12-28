@@ -1,9 +1,9 @@
 {
   "name": "tempmail-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "MCP server for disposable email: create an inbox, wait for the message, get the confirmation code",
   "license": "MIT",
-  "author": "Temp Mail Generator (https://tempmailgenerator.net)",
+  "author": "CrazyMailing (https://crazymailing.com)",
   "type": "module",
   "bin": {
     "tempmail-mcp": "dist/index.js"
@@ -25,7 +25,7 @@
     "type": "git",
     "url": "git+https://github.com/dvlop/tempmail-mcp.git"
   },
-  "homepage": "https://tempmailgenerator.net/api/",
+  "homepage": "https://crazymailing.com/api/",
   "scripts": {
     "build": "tsc",
     "prepublishOnly": "npm run build"

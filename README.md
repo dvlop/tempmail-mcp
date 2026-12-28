@@ -23,7 +23,7 @@ their inbox. At that moment the automation stops being automation.
 }
 ```
 
-Get a key at [tempmailgenerator.net/account](https://tempmailgenerator.net/account/).
+Get a key at [crazymailing.com/account](https://crazymailing.com/account/).
 Free, no card, one key per account.
 
 For Claude Code:
@@ -69,9 +69,9 @@ service to mass produce accounts, it becomes their incident and then ours.
 | Variable | Default | Purpose |
 |---|---|---|
 | `TEMPMAIL_API_KEY` | required | Your key. |
-| `TEMPMAIL_BASE_URL` | `https://tempmailgenerator.net` | Only for self-hosted installs. |
+| `TEMPMAIL_BASE_URL` | `https://crazymailing.com` | Only for self-hosted installs. |
 
-API reference: <https://tempmailgenerator.net/api/>
+API reference: <https://crazymailing.com/api/>
 
 ## License
 

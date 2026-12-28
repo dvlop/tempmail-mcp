@@ -6,7 +6,7 @@
  * другим означает переписывать разбор ответов в каждом инструменте.
  */
 
-const DEFAULT_BASE = "https://tempmailgenerator.net";
+const DEFAULT_BASE = "https://crazymailing.com";
 
 export type Mailbox = {
   id: string;

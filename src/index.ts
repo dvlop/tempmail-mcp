@@ -21,7 +21,7 @@ const BASE = process.env["TEMPMAIL_BASE_URL"];
 
 if (!KEY) {
   console.error(
-    "TEMPMAIL_API_KEY не задан. Ключ выдаётся в личном кабинете: https://tempmailgenerator.net/account/",
+    "TEMPMAIL_API_KEY не задан. Ключ выдаётся в личном кабинете: https://crazymailing.com/account/",
   );
   process.exit(1);
 }
